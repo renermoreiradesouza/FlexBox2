@@ -6,14 +6,13 @@
 
 .flex-item{
     display: flex;
-    justify-Content: center;
+    justify-content: space-around;
 }
 
-.card{
+.box{
+    border: 1px solid green;
     width: 50px;
     height: 50px;
-    border: 1px solid #000;
     margin: 10px;
-    border-radius: 10px;
-    background: #02caca;
+    padding: 10px;
 }
